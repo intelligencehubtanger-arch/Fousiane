@@ -1,0 +1,6 @@
+{
+  "name": "Vector 3D",
+  "description": "A minimalist first-person 3D parkour game with fluid jumping and sliding mechanics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
